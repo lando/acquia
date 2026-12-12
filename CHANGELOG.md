@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.8.2 - [December 12, 2026](https://github.com/lando/acquia/releases/tag/v1.8.2)
+
 * Fixed MySQL 8.4 startup failure by removing hardcoded `mysql_native_password` authentication [lando/mysql#69](https://github.com/lando/mysql/issues/69)
 * Removed `--ansi` flag from composer tooling command to prevent escape codes in redirected output
 * Updated to [@lando/php@1.13.0](https://github.com/lando/php/releases/tag/v1.13.0) to fix Xdebug log permissions after root builds and enable `mod_headers` and `mod_expires` by default on Apache.
