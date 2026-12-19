@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.8.3 - [December 19, 2026](https://github.com/lando/acquia/releases/tag/v1.8.3)
+
 * Updated to [@lando/php@1.13.1](https://github.com/lando/php/releases/tag/v1.13.1) to fix MariaDB 11 client `ERROR 2026` TLS errors when tools such as Drush pass `--defaults-file`.
 
 ## v1.8.2 - [December 12, 2026](https://github.com/lando/acquia/releases/tag/v1.8.2)
